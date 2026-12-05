@@ -18,9 +18,9 @@ This repository collects some of the hands-on portfolio activities from the cour
 
 | # | Project | Summary | Skills |
 |---|---------|---------|--------|
-| 01 | [Security Audit](./01-security-audit/audit.md) | Conducted a security audit of a fictional company's controls and compliance. | Risk assessment, NIST CSF, compliance |
-| 02 | [Incident Report](./02-incident-report/report.md) | Documented a security incident using an incident handler's journal. | Incident response, documentation |
-| 03 | *[Next project]* | *One-line summary of what I did.* | *Skills used* |
+| 01 | [SQL Filters](./01-sql-filters/sql-filters.md) | Used SQL filters to investigate suspicious login attempts and identify employee machines needing security updates. | SQL, AND / OR / NOT, LIKE & wildcards, date and time filtering |
+
+<!-- | 02 | *[Next project]* | *One-line summary of what I did.* | *Skills used* | -->
 
 > Each project folder contains the scenario, my approach, and what I learned.
 

@@ -19,6 +19,7 @@ This repository collects some of the hands-on portfolio activities from the cour
 | # | Project | Summary | Skills |
 |---|---------|---------|--------|
 | 01 | [SQL Filters](./01-sql-filters/sql-filters.md) | Used SQL filters to investigate suspicious login attempts and identify employee machines needing security updates. | SQL, AND / OR / NOT, LIKE & wildcards, date and time filtering |
+| 02 | [Assest Protection](./02-asset-inventory/asses-inventory.md) | Created a classification table based on asset classification for devices that can be found when working from a home. | Asset protection, asset classification and network security. |
 
 <!-- | 02 | *[Next project]* | *One-line summary of what I did.* | *Skills used* | -->
 

@@ -1,6 +1,6 @@
 # cybersecurity-portfolio
 
-Hi, I'm **[Dillan Sherratt]**, an apprentice engineer and full-stack developer (Vue.js, .NET/C#) based in the UK, currently completing the **Google Cybersecurity Professional Certificate**.
+Hi, I'm **[ Dillan Sherratt ]**, an apprentice engineer and full-stack developer (Vue.js, .NET/C#) based in the UK, currently completing the **Google Cybersecurity Professional Certificate**.
 
 This repository collects some of the hands-on portfolio activities from the course, alongside my own notes and projects as I build my security skills.
 
@@ -19,8 +19,8 @@ This repository collects some of the hands-on portfolio activities from the cour
 | # | Project | Summary | Skills |
 |---|---------|---------|--------|
 | 01 | [SQL Filters](./01-sql-filters/sql-filters.md) | Used SQL filters to investigate suspicious login attempts and identify employee machines needing security updates. | SQL, AND / OR / NOT, LIKE & wildcards, date and time filtering |
-| 02 | [Asset Protection](./02-asset-inventory/asses-inventory.md) | Created a classification table based on asset classification for devices that can be found when working from a home. | Asset protection, asset classification and network security. |
-
+| 02 | [Asset Protection](./02-assets-threats-vulnerabilities/asset-inventory.md) | Created a classification table based on asset classification for devices that can be found when working from a home. | Asset protection, asset classification and network security. |
+| 03 | [Risk Assessment](./02-assets-threats-vulnerabilities/risk-assessment.md) |Scored five risks to a bank's funds by likelihood and severity to prioritise security efforts in a risk register. | Risk assessment, risk registers, risk matrices, threat analysis |
 <!-- | 02 | *[Next project]* | *One-line summary of what I did.* | *Skills used* | -->
 
 > Each project folder contains the scenario, my approach, and what I learned.

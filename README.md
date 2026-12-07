@@ -21,7 +21,8 @@ This repository collects some of the hands-on portfolio activities from the cour
 | 01 | [SQL Filters](./01-sql-filters/sql-filters.md) | Used SQL filters to investigate suspicious login attempts and identify employee machines needing security updates. | SQL, AND / OR / NOT, LIKE & wildcards, date and time filtering |
 | 02 | [Asset Protection](./02-assets-threats-vulnerabilities/asset-inventory.md) | Created a classification table based on asset classification for devices that can be found when working from a home. | Asset protection, asset classification and network security. |
 | 03 | [Risk Assessment](./02-assets-threats-vulnerabilities/risk-assessment.md) |Scored five risks to a bank's funds by likelihood and severity to prioritise security efforts in a risk register. | Risk assessment, risk registers, risk matrices, threat analysis |
-<!-- | 02 | *[Next project]* | *One-line summary of what I did.* | *Skills used* | -->
+| 04 | [Data Handling Practices](./02-risk-and-asset-management/data-handling-practices.md) | Analysed a data leak caused by poor access controls and recommended least privilege improvements based on NIST SP 800-53. | Least privilege, access control, NIST SP 800-53, incident analysis |
+
 
 > Each project folder contains the scenario, my approach, and what I learned.
 

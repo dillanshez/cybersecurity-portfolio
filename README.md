@@ -22,6 +22,7 @@ This repository collects some of the hands-on portfolio activities from the cour
 | 02 | [Asset Protection](./02-assets-threats-vulnerabilities/asset-inventory.md) | Created a classification table based on asset classification for devices that can be found when working from a home. | Asset protection, asset classification and network security. |
 | 03 | [Risk Assessment](./02-assets-threats-vulnerabilities/risk-assessment.md) |Scored five risks to a bank's funds by likelihood and severity to prioritise security efforts in a risk register. | Risk assessment, risk registers, risk matrices, threat analysis |
 | 04 | [Data Handling Practices](./02-risk-and-asset-management/data-handling-practices.md) | Analysed a data leak caused by poor access controls and recommended least privilege improvements based on NIST SP 800-53. | Least privilege, access control, NIST SP 800-53, incident analysis |
+| 05 | [Decrypt an Encrypted Message](./01-linux-and-sql/decrypt-message.md) | Used Linux commands to find a hidden file, break a Caesar cipher and decrypt an AES-256 encrypted file. | Linux CLI, cryptography, Caesar cipher, OpenSSL |
 
 
 > Each project folder contains the scenario, my approach, and what I learned.

@@ -27,7 +27,7 @@ This repository collects the hands-on portfolio activities from the course, alon
 | Module | Focus | Activities |
 |--------|-------|:----------:|
 | [Tools of the Trade: Linux and SQL](./01-linux-and-sql/) | Querying databases with SQL filters | 1 |
-| [Assets, Threats, and Vulnerabilities](./02-assets-threats-vulnerabilities/) | Asset classification, risk assessment, least privilege, cryptography | 5 |
+| [Assets, Threats, and Vulnerabilities](./02-assets-threats-vulnerabilities/) | Asset classification, risk assessment, least privilege, cryptography | 6 |
 
 > Each module page lists its activities. Each activity covers the scenario, my approach and what I learned.
 

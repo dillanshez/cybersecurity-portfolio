@@ -8,6 +8,7 @@ Activities from the **Assets, Threats, and Vulnerabilities** course of the Googl
 | [Risk Assessment](./risk-assessment.md) | Scored five risks to a bank's funds by likelihood and severity to prioritise security efforts in a risk register. | Risk assessment, risk registers, risk matrices, threat analysis |
 | [Data Handling Practices](./data-handling-practices.md) | Analysed a data leak caused by poor access controls and recommended least privilege improvements based on NIST SP 800-53. | Least privilege, access control, NIST SP 800-53, incident analysis |
 | [Decrypt an Encrypted Message](./decrypt-encrypted-messages.md) | Used Linux commands to find a hidden file, break a Caesar cipher and decrypt an AES-256 encrypted file. | Linux CLI, cryptography, Caesar cipher, OpenSSL |
+| [Create Hash Values](./create-hash-values.md) | Used Linux commands to create hash values (`sha256sum`) and then the cmp command to compare them to locate the difference. | Linux CLI, Hashing, `sha256sum` |
 
 ---
 
